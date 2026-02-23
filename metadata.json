@@ -1,0 +1,7 @@
+{
+  "name": "অরণ্যের রহস্য (Mystery of the Forest)",
+  "description": "একটি কণ্ঠস্বর-চালিত অ্যাডভেঞ্চার গেম যেখানে আপনি আপনার সিদ্ধান্তের মাধ্যমে গল্পটি এগিয়ে নিয়ে যান।",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
